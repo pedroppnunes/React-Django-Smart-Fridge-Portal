@@ -1,0 +1,22 @@
+[
+  {
+    "image": "http://localhost:8000/idjango/media/slideshow/breakfast.jpg",
+    "title": "slideshow.slide_0_title",
+    "description": "slideshow.slide_0_desc"
+  },
+  {
+    "image": "http://localhost:8000/idjango/media/slideshow/burger.jpg",
+    "title": "slideshow.slide_1_title",
+    "description": "slideshow.slide_1_desc"
+  },
+  {
+    "image": "http://localhost:8000/idjango/media/slideshow/foods.jpg",
+    "title": "slideshow.slide_2_title",
+    "description": "slideshow.slide_2_desc"
+  },
+  {
+    "image": "http://localhost:8000/idjango/media/slideshow/sushi.jpg",
+    "title": "slideshow.slide_3_title",
+    "description": "slideshow.slide_3_desc"
+  }
+]

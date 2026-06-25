@@ -1,0 +1,6 @@
+/* 
+   index.css has been cleaned up.
+   The Vite default boilerplate was removed because it overrode the application's layout,
+   forcing the width to 1126px and breaking `#root` flex alignments.
+   All core styling is managed securely in css/styles.css.
+*/
