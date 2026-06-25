@@ -40,13 +40,7 @@ The architecture follows a strict separation of concerns:
 
 ## 📖 Documentação & Guias de Instalação (Português)
 
-# Projeto DIAM - 2025/2026: iFridge
-
-## 👥 Grupo 3
-- Catarina Figueiredo, 122706
-- Pedro Nunes, 122704
-- Sebastian Rodriguez, 122667
-- Tiago Candeias, 122676
+# Projeto 2025/2026: iFridge
 
 ## 🚀 Como Instalar e Executar o Projeto
 
